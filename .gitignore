@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/*.pth
+!models/fabricguard_cnn.pth
+data/raw/

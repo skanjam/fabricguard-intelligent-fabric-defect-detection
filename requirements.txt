@@ -1,0 +1,6 @@
+torch
+streamlit
+opencv-python
+scikit-learn
+matplotlib
+Pillow
